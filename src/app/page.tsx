@@ -21,13 +21,22 @@ export default function Home() {
             AI 선생님과 함께 차근차근 멋진 기획서를 완성해볼까요?
           </p>
           
-          <Link
-            href="/select"
-            className="inline-block w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white font-bold text-lg sm:text-xl px-12 py-4 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0"
-            aria-label="게임 기획 시작하기"
-          >
-            시작하기
-          </Link>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <Link
+              href="/select"
+              className="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white font-bold text-lg px-10 py-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 text-center"
+              aria-label="게임 기획 시작하기"
+            >
+              시작하기
+            </Link>
+            <Link
+              href="/guide"
+              className="w-full sm:w-auto bg-white hover:bg-gray-50 border border-gray-200 text-gray-800 font-bold text-lg px-10 py-4 rounded-2xl shadow-sm hover:shadow transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 text-center"
+              aria-label="사용방법 가이드 보기"
+            >
+              사용방법 알아보기
+            </Link>
+          </div>
         </div>
       </div>
     </div>

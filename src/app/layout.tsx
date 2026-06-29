@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "과학으로 세상밝히기, 건강게임 만들기",
@@ -25,6 +26,7 @@ export default function RootLayout({
         <main className="flex-grow flex flex-col">
           {children}
         </main>
+        <Footer />
       </body>
     </html>
   );
